@@ -1,0 +1,24 @@
+version: '3.8'
+services:
+  # Service 1: Aplikasi Web Kita
+  web-app:
+    build: .
+    ports:
+      - "3000:3000"
+    depends_on:
+      - db_postgres
+    environment:
+      - DB_HOST=db_postgres
+      - DB_USER=mahasiswa
+      - DB_PASS=rahasia123
+      - DB_NAME=kampus_db
+
+  # Service 2: Database Postgres
+  db_postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: mahasiswa
+      POSTGRES_PASSWORD: rahasia123
+      POSTGRES_DB: kampus_db
+    ports:
+      - "5432:5432"

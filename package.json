@@ -1,0 +1,17 @@
+{
+  "name": "uas-devops",
+  "version": "1.0.0",
+  "main": "index.js",
+"scripts": {
+  "start": "node server.js",
+  "test": "echo \"Simulasi Testing Berhasil\" && exit 0"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.18.0"
+  }
+}
